@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: 
+Disallow: /cgi-bin/
+Allow: /
+Allow: /sitemap.xml
+Sitemap: https://sysmoit.com/sitemap.xml
+Sitemap: https://www.sysmoit.com/sitemap.xml
